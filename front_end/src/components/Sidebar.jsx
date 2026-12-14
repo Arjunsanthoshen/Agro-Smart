@@ -7,8 +7,7 @@ import {
     FiRss, 
     FiWind, 
     FiDroplet, 
-    FiBookOpen, 
-    FiAlertTriangle 
+    FiBookOpen
 } from 'react-icons/fi';
 import './Sidebar.css'; // We'll create this file for styling
 
@@ -38,9 +37,6 @@ const Sidebar = () => {
                 </NavLink>
                 <NavLink to="/app/resources">
                     <FiBookOpen /> <span>Resources</span>
-                </NavLink>
-                <NavLink to="/app/locust-watch">
-                    <FiAlertTriangle /> <span>Locust Watch</span>
                 </NavLink>
             </nav>
         </aside>

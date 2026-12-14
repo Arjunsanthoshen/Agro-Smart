@@ -8,7 +8,6 @@ import AgriculturalNews from './pages/AgriculturalNews';
 import Weather from './pages/Weather';
 import Irrigation from './pages/Irrigation';
 import Resources from './pages/Resources';
-import LocustWatch from './pages/LocustWatch';
 import { AppProvider } from './context/AppContext';
 import './App.css';
 
@@ -25,7 +24,6 @@ function App() {
           <Route path="weather" element={<Weather />} />
           <Route path="irrigation" element={<Irrigation />} />
           <Route path="resources" element={<Resources />} />
-          <Route path="locust-watch" element={<LocustWatch />} />
         </Route>
       </Routes>
     </Router>

@@ -86,17 +86,6 @@ app.get('/api/weather', async (req, res) => {
     }
 });
 
-// 6. Locust Watch Data (FAO - Static Info)
-// NOTE: FAO does not provide a real-time API. This route provides static links to official resources.
-app.get('/api/locust-watch', (req, res) => {
-    res.json({
-        message: "Real-time locust tracking via a public API is not available. FAO provides the most reliable data through situation maps and bulletins on its official website.",
-        situationMapUrl: "https://www.fao.org/ag/locusts/en/info/info/index.html",
-        bulletinsUrl: "https://www.fao.org/ag/locusts/en/info/info/archives/index.html",
-    });
-});
-
-
 app.listen(PORT, () => {
     console.log(`Server is running on http://localhost:${PORT}`);
 });
